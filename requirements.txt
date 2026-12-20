@@ -1,0 +1,7 @@
+# Tested structural-validation environment (Python 3.12).
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+# Required for the original XGBoost backend; not installed in the local smoke-test environment.
+xgboost>=2.0,<4.0

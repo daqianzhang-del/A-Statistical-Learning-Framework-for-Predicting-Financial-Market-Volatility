@@ -1,0 +1,59 @@
+column,type,classification
+date,id (date),id
+index_name,id (categorical),id
+y_t,target (continuous),target
+rv_t_annualized,diagnostic (continuous),diagnostic
+rv_t_level,diagnostic (continuous),diagnostic
+vix_level,diagnostic (continuous),diagnostic
+crisis_flag,diagnostic (categorical),diagnostic
+crisis_binary,diagnostic (binary),diagnostic
+regime,categorical (1/2/3),keep_as_feature
+p_low,probability,keep_as_feature
+p_med,probability,keep_as_feature
+p_high,probability,keep_as_feature
+delta_p_high,probability change,keep_as_feature
+dominant_state,categorical (0/1/2),keep_as_feature
+regime_dummy_low,binary,keep_as_feature
+regime_dummy_med,binary,keep_as_feature
+regime_dummy_high,binary,keep_as_feature
+regime_entropy,continuous,keep_as_feature
+log_return,continuous,keep_as_feature
+rv_t,continuous (standardised feature),keep_as_feature
+rv_lag1,continuous,keep_as_feature
+rv_lag5,continuous,keep_as_feature
+rv_mean5,continuous,keep_as_feature
+rv_mean22,continuous,keep_as_feature
+rv_std22,continuous,keep_as_feature
+log_rv,continuous,keep_as_feature
+rv_change,continuous,keep_as_feature
+rv_d,continuous,keep_as_feature
+rv_w,continuous,keep_as_feature
+rv_m,continuous,keep_as_feature
+vix,continuous (standardised feature),keep_as_feature
+vix_chg_1w,continuous,keep_as_feature
+vix_term_slope,continuous,keep_as_feature
+vix_futures_spread,continuous,keep_as_feature
+vix_percentile_252,"continuous (bounded [0,1])",keep_as_feature
+term_spread,continuous,keep_as_feature
+credit_spread,continuous,keep_as_feature
+cpi_surprise,continuous,keep_as_feature
+unemp_change,continuous,keep_as_feature
+epu,continuous,keep_as_feature
+oil_log_return,continuous,keep_as_feature
+epu_zscore_252,continuous (rolling z-score),keep_as_feature
+ravenpack_sentiment_lag1,continuous,keep_as_feature
+twitter_fear_greed_lag1,continuous,keep_as_feature
+google_trends_recession_lag1,continuous,keep_as_feature
+put_call_ratio_lag1,continuous,keep_as_feature
+p_high_x_twitter_fear_greed_lag1,continuous,keep_as_feature
+p_high_x_epu_zscore_252,continuous,keep_as_feature
+p_low_x_rv_mean22,continuous,keep_as_feature
+regime_dummy_high_x_vix,continuous,keep_as_feature
+day_of_week,categorical (0-4),keep_as_feature
+month,categorical (1-12),keep_as_feature
+is_month_end,binary,keep_as_feature
+missing_flag_rv,binary,keep_as_feature
+missing_flag_vix,binary,keep_as_feature
+missing_flag_macro,binary,keep_as_feature
+missing_flag_sentiment,binary,keep_as_feature
+split,split,split
